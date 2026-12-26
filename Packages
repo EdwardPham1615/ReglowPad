@@ -1,0 +1,15 @@
+Package: io.github.edwardpham1615.reglowpad
+Name: ReglowPad
+Version: 1.0.0
+Architecture: iphoneos-arm
+Depends: mobilesubstrate, uikittools
+Section: Utilities
+Maintainer: Edward Pham
+Author: Edward Pham, Kitround (GranPad)
+Homepage: https://github.com/EdwardPham1615/ReglowPad
+Description: Use the iPad as an extra display for your Mac, over USB or Wi-Fi. Needs the ReglowPad Mac app.
+Filename: debs/reglowpad_1.0.0_iphoneos-arm.deb
+Size: 89088
+MD5sum: fb652c075fde74b74d601b85549e55d2
+SHA256: aa6382d935a38d96102b42cc1e00b4e8480403f56bb6a6d02194677e976374dd
+
